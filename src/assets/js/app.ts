@@ -42,7 +42,7 @@ import SoundEffects from '@js/SoundEffects';
   }
 
   const soundEffects = new SoundEffects();
-  const MAX_REEL_ITEMS = 200;
+  const MAX_REEL_ITEMS = 100;
   const CONFETTI_COLORS = ['#26ccff', '#a25afd', '#ff5e7e', '#88ff5a', '#fcff42', '#ffa62d', '#ff36ff'];
   let confettiAnimationId;
 
@@ -83,7 +83,8 @@ import SoundEffects from '@js/SoundEffects';
     drawButton.disabled = true;
     settingsButton.disabled = true;
 
-    soundEffects.spin((MAX_REEL_ITEMS - 1) / 50);
+    soundEffects.spin((MAX_REEL_ITEMS - 1) / 15);
+    // Calculate the total duration
   };
 
   /**  Functions to be trigger after spinning */
